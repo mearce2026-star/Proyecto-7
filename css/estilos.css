@@ -1,0 +1,22 @@
+.caja1{
+    width: 400px;
+    height: 100px;
+    background-color: brown;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.caja2{
+    width: 400px;
+    height: 100px;
+    background-color: orange;
+    border: 2px solid black;
+    margin: 10px;
+}
+.caja3{
+    width: 400px;
+    height: 100px;
+    background-color: antiquewhite;
+    border: 2px solid black;
+    margin: 10px;
+}
